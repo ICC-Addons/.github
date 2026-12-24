@@ -10,6 +10,7 @@ Addons for **WoW Forever**, made by a small group of friends.
 | [**Tooltip Tidy**](https://github.com/ICC-Addons/TooltipTidy) | Cleans up tooltips and separates the lines added by different addons. | [Latest release](https://github.com/ICC-Addons/TooltipTidy/releases/latest) |
 | [**Forever Prof Guide**](https://github.com/ICC-Addons/ForeverProfGuide) | 1–300 leveling steps and shopping lists for seven professions, priced live from Auctioneer. | [Latest release](https://github.com/ICC-Addons/ForeverProfGuide/releases/latest) |
 | [**HealerMana**](https://github.com/ICC-Addons/HealerMana) | Shows your group's healers' mana % at the top of the screen. Low mana gets big. | [Latest release](https://github.com/ICC-Addons/HealerMana/releases/latest) |
+| [**Mage Utilities**](https://github.com/ICC-Addons/MageUtilities) | Helpers for mages, starting with an Arcane Blast stack tracker and timer. | [Latest release](https://github.com/ICC-Addons/MageUtilities/releases/latest) |
 
 ## Installing an addon
 
