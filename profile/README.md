@@ -11,6 +11,7 @@ Addons for **WoW Forever**, made by a small group of friends.
 | [**Forever Prof Guide**](https://github.com/ICC-Addons/ForeverProfGuide) | 1–300 leveling steps and shopping lists for seven professions, priced live from Auctioneer. | [Latest release](https://github.com/ICC-Addons/ForeverProfGuide/releases/latest) |
 | [**HealerMana**](https://github.com/ICC-Addons/HealerMana) | Shows your group's healers' mana % at the top of the screen. Low mana gets big. | [Latest release](https://github.com/ICC-Addons/HealerMana/releases/latest) |
 | [**Mage Utilities**](https://github.com/ICC-Addons/MageUtilities) | Helpers for mages, starting with an Arcane Blast stack tracker and timer. | [Latest release](https://github.com/ICC-Addons/MageUtilities/releases/latest) |
+| [**Bank Restock**](https://github.com/ICC-Addons/BankRestock) | Tops up your consumables from the bank to the minimums you set, whenever you open it. | [Latest release](https://github.com/ICC-Addons/BankRestock/releases/latest) |
 
 ## Installing an addon
 
